@@ -1,4 +1,5 @@
 # Mercury
+<img src="https://github.com/onknight/Mercury-textig-app-/blob/main/Messager%20App%20Wallpaper.jpg?raw=true" alt="Mercury App Wallpaper" width="400" />
 
 **Big-button texting for Android, by Onknight Studios.**
 
