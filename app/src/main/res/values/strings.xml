@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mercury</string>
+    <string name="title_mercury">MERCURY</string>
+    <string name="tap_to_text">TAP A CONTACT TO TEXT</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_conversations">Conversations</string>
+    <string name="nav_wallpaper">Wallpaper</string>
+    <string name="nav_edit">Edit</string>
+    <string name="send">SEND</string>
+    <string name="type_message">Type a message…</string>
+    <string name="conversations">Conversations</string>
+    <string name="no_conversations">No conversations yet</string>
+    <string name="edit_mode_on">Edit mode ON – drag tiles to reorder, long-press to edit</string>
+    <string name="edit_mode_off">Edit mode off</string>
+    <string name="delete_all">Delete all</string>
+    <string name="conv_hint">Press and hold a conversation to save it as a text file or delete it</string>
+    <string name="picture_message">Picture message</string>
+</resources>

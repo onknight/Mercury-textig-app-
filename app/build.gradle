@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.onknight.mercury'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.onknight.mercury"
+        minSdk 26
+        targetSdk 35
+        versionCode 13
+        versionName "1.2.1"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding false
+    }
+}
+
+dependencies {
+    // Intentionally empty: Mercury uses only the Android framework APIs.
+    // (No AndroidX, no Kotlin, no third-party SDKs.)
+}

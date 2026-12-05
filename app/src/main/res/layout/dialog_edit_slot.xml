@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/dlgTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit slot"
+            android:textColor="@color/cyan"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/dlgContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/white"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/dlgPickContact"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_pill"
+            android:gravity="center"
+            android:text="Change contact"
+            android:textColor="@color/on_cyan"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/dlgPickPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_pill"
+            android:gravity="center"
+            android:text="Pick custom photo"
+            android:textColor="@color/on_cyan"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/dlgChannelLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Preferred channel"
+            android:textColor="@color/cyan"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/dlgChannels"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton
+                android:id="@+id/chSms"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Mercury SMS/MMS"
+                android:textColor="@color/white"
+                android:textSize="17sp" />
+            <RadioButton
+                android:id="@+id/chWhatsapp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="WhatsApp"
+                android:textColor="@color/white"
+                android:textSize="17sp" />
+            <RadioButton
+                android:id="@+id/chMessenger"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Facebook Messenger"
+                android:textColor="@color/white"
+                android:textSize="17sp" />
+            <RadioButton
+                android:id="@+id/chSignal"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Signal"
+                android:textColor="@color/white"
+                android:textSize="17sp" />
+            <RadioButton
+                android:id="@+id/chTelegram"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Telegram"
+                android:textColor="@color/white"
+                android:textSize="17sp" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/dlgClear"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_tile_border"
+            android:gravity="center"
+            android:text="Clear slot"
+            android:textColor="@color/cyan"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>
