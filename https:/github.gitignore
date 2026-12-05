@@ -1,0 +1,25 @@
+# Gradle / Android Studio
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.iml
+.idea/
+.kotlin/
+
+# Built apps and signing keys (never commit a keystore)
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+release/
+keystore.properties
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
