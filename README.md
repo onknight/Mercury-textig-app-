@@ -1,6 +1,8 @@
 # Mercury
 <img src="https://github.com/onknight/Mercury-textig-app-/blob/main/Messager%20App%20Wallpaper.jpg?raw=true" alt="Mercury App Wallpaper" width="400" />
 
+AI Artist, Hobbyist Coder & Disability Advocate 🎨💻 | Offline-first apps, home servers & digital art 🏠 | ☕ buymeacoffee.com/onknightstudios
+
 **Big-button texting for Android, by Onknight Studios.**
 
 Mercury replaces your phone's texting app with twelve big photo tiles. To text someone, you tap
